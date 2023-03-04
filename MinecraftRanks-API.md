@@ -1,6 +1,7 @@
-**Events**:
+# **Events**:
  - [PlayerRankChangeEvent](https://github.com/maxjackson2/Minecraftranks/blob/main/src/main/java/com/minecraft/ranks/api/events/PlayerRankChangeEvent.java)([OfflinePlayer](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/OfflinePlayer.html), Rank) - Called when the rank of the player changes
 
+# Main Classes
 **[Rank](https://github.com/maxjackson2/Minecraftranks/blob/main/src/main/java/com/minecraft/ranks/api/ranks/Rank.java) class**:
   - Field: suffix (String)
   - Field: displayName (String)
